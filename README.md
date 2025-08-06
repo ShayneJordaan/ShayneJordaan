@@ -9,4 +9,4 @@ Java | SQL | JDBC | Swing | MySQL | Git | Object-Oriented programming
 - **Stock Manager** - GUI-based stock tracking system with SQL database backend
 
 ## Get in Touch
-[LinkedIn](https://linkedin.com/in/Shayne Jordaan) | shaynejordaan@icloud.com
+[LinkedIn](https://linkedin.com/in/ShayneJordaan) | shaynejordaan@icloud.com
